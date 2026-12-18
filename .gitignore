@@ -1,0 +1,11 @@
+# Files the examples write (the images in assets/ are part of the repo)
+image.*
+image-*.*
+!assets/**
+
+# Never commit a key
+.env
+
+node_modules/
+__pycache__/
+.venv/

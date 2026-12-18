@@ -1,0 +1,14 @@
+{
+  "name": "uncensored-midjourney-alternatives-examples",
+  "private": true,
+  "description": "Generate an image with the eroq API (https://eroq.ai/docs/images) using Node's built-in fetch. No dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "image": "node generate-image.mjs",
+    "check": "node --check generate-image.mjs"
+  }
+}
