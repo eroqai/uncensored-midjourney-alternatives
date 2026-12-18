@@ -107,7 +107,7 @@ The full, current list (models come and go): `./scripts/image-prices.sh`, free, 
 
 **Content and privacy, plainly.**
 
-- eroq's own engines follow one written policy instead of a model filter: fiction only; nothing involving minors, no real identifiable people without consent, nothing illegal ([policy](https://eroq.ai/legal/aup)). Every character is 18 or older. A refused request answers `400 content_blocked` before anything is charged.
+- eroq's own engines follow one written policy rather than a blanket content filter: fiction only; nothing involving minors, no real identifiable people without consent, nothing illegal ([policy](https://eroq.ai/legal/aup)). Every character is 18 or older. A refused request answers `400 content_blocked` before anything is charged.
 - Named third-party models (Nano Banana, GPT Image, Seedream, FLUX.3, Grok Imagine, and video engines such as Seedance and Veo) keep their providers' moderation and are not private.
 - Private mode (`"private": true`) exists only on eroq's own engines (those `/v1/engines` marks `private`). It keeps no file and no library entry of the render: an image comes back once, inline, and a clip through a temporary link whose file is deleted 30 minutes after upload.
 - Without private mode, creations stay private in your library until you publish them.
